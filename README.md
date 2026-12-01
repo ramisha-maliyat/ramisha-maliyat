@@ -26,7 +26,7 @@ I'm a software developer with a BSc in Computer Science & Engineering from AUST.
 
 ---
 
-## Tech stack
+
 
 **Languages**
 
@@ -51,7 +51,7 @@ I'm a software developer with a BSc in Computer Science & Engineering from AUST.
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 
-*(Edit this list to match the "Tech Stack" section on your site.)*
+
 
 ---
 
